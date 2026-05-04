@@ -1,0 +1,19 @@
+{
+  "name": "tnors",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Utils lib",
+  "main": "tnors.js",
+  "types": "tnors.d.ts",
+  "author": "CL journeyor",
+  "license": "MIT",
+  "keywords": [
+    "typescript",
+    "util"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/cl-journeyor/tnors.git"
+  },
+  "homepage": "https://github.com/cl-journeyor/tnors"
+}
